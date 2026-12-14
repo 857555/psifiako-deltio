@@ -1,0 +1,41 @@
+{
+  "name": "ΨΗΦΙΑΚΟ ΔΕΛΤΙΟ ΑΠΟΣΤΟΛΗΣ — Route Desk",
+  "short_name": "Route Desk",
+  "description": "Ψηφιακή Διακίνηση Αγαθών: έντυπα, ρόλοι και σχέσεις μεταξύ οντοτήτων.",
+  "lang": "el",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone"],
+  "orientation": "any",
+  "background_color": "#FBF5F0",
+  "theme_color": "#A85436",
+  "categories": ["education", "business", "productivity"],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Τι είναι το Ψηφιακό Δελτίο Αποστολής",
+      "short_name": "Τι είναι το Δελτίο",
+      "url": "./?tab=v2"
+    },
+    {
+      "name": "Διάγραμμα διακινήσεων",
+      "short_name": "Διάγραμμα διακινήσεων",
+      "url": "./?tab=vt"
+    }
+  ]
+}

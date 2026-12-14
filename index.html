@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="el" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FBF5F0">
+<meta name="description" content="Εργαλείο μελέτης ροών αγαθών: ποιο έντυπο χρειάζεται, ποιος το συντάσσει και πώς συνδέονται οι ρόλοι.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="./icon-512.png">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<link rel="stylesheet" href="./styles.css">
+<title>ΨΗΦΙΑΚΟ ΔΕΛΤΙΟ ΑΠΟΣΤΟΛΗΣ · Route Desk</title>
+</head>
+<body>
+<div class="workstation">
+
+  <header class="titlebar">
+    <div class="brand">
+      <img class="mark" src="./logo.png" alt="Σήμα Ψηφιακού Δελτίου Αποστολής">
+      <div class="brand-text">
+        <strong>ΨΗΦΙΑΚΟ ΔΕΛΤΙΟ ΑΠΟΣΤΟΛΗΣ</strong>
+        <span>Ψηφιακή Διακίνηση Αγαθών</span>
+      </div>
+    </div>
+    <div class="titlebar-actions">
+      <span class="sys-tag brand-signature">ΦΟΡΟΜΕΘΟΔΟΣ</span>
+      <button class="tool" id="themeBtn" type="button">◑ Σκοτεινό</button>
+      <button class="tool primary" id="installBtn" type="button" hidden>⤓ Εγκατάσταση</button>
+    </div>
+  </header>
+
+  <div class="menubar" aria-label="Γραμμή εντολών">
+    <div class="menu">
+      <button class="menu-trigger" type="button" aria-expanded="false">Αρχείο εργασίας</button>
+      <div class="menu-pop">
+        <button type="button" id="menuPrint">Εκτύπωση <kbd>Ctrl+P</kbd></button>
+      </div>
+    </div>
+    <div class="menu">
+      <button class="menu-trigger" type="button" aria-expanded="false">Τμήματα</button>
+      <div class="menu-pop">
+        <button type="button" data-v="v2">Τι είναι το Ψηφιακό Δελτίο Αποστολής <kbd>1</kbd></button>
+        <button type="button" data-v="vl">Κύκλος ζωής παραστατικού <kbd>2</kbd></button>
+        <button type="button" data-v="v1">Παραδείγματα έκδοσης Δ.Α. <kbd>3</kbd></button>
+        <button type="button" data-v="vt">Διάγραμμα διακινήσεων <kbd>4</kbd></button>
+        <button type="button" data-v="v3">Ερωτήσεις-Απαντήσεις <kbd>5</kbd></button>
+      </div>
+    </div>
+    <div class="menu">
+      <button class="menu-trigger" type="button" aria-expanded="false">Εργαλεία</button>
+      <div class="menu-pop">
+        <button type="button" id="menuTheme">Εναλλαγή θέματος <kbd>Θέμα</kbd></button>
+      </div>
+    </div>
+    <span class="menubar-spacer"></span>
+  </div>
+
+  <div class="workspace">
+
+    <nav class="chapters module-nav" aria-label="Πίνακας τμημάτων">
+      <div class="nav-cap">ΤΜΗΜΑΤΑ</div>
+      <button type="button" data-v="v2" class="on" data-title="Τι είναι το Ψηφιακό Δελτίο Αποστολής"><b>01</b><span>Τι είναι το Ψηφιακό Δελτίο Αποστολής</span></button>
+      <button type="button" data-v="vl" data-title="Κύκλος ζωής παραστατικού"><b>02</b><span>Κύκλος ζωής παραστατικού</span></button>
+      <button type="button" data-v="v1" data-title="Παραδείγματα έκδοσης Δ.Α."><b>03</b><span>Παραδείγματα έκδοσης Δ.Α.</span></button>
+      <button type="button" data-v="vt" data-title="Διάγραμμα διακινήσεων"><b>04</b><span>Διάγραμμα διακινήσεων</span></button>
+      <button type="button" data-v="v3" data-title="Ερωτήσεις-Απαντήσεις"><b>05</b><span>Ερωτήσεις-Απαντήσεις</span></button>
+      <div class="nav-foot">
+        <span>05 ΤΜΗΜΑΤΑ</span>
+      </div>
+    </nav>
+
+    <main class="module-main">
+      <div class="module-bar">
+        <div class="record-title">
+          <span>ΤΜΗΜΑ</span>
+          <strong id="crumbCurrent">Τι είναι το Ψηφιακό Δελτίο Αποστολής</strong>
+        </div>
+        <div class="module-tools">
+          <button class="fn on" type="button" data-v="v2">Τι είναι το Ψηφιακό Δελτίο Αποστολής</button>
+          <button class="fn" type="button" data-v="vl">Κύκλος ζωής</button>
+          <button class="fn" type="button" data-v="v1">Παραδείγματα</button>
+          <button class="fn" type="button" data-v="vt">Διακινήσεις</button>
+          <button class="fn" type="button" data-v="v3">Ερωτήσεις-Απαντήσεις</button>
+          <button class="tool" id="printBtn" type="button" aria-label="Εκτύπωση">⎙</button>
+        </div>
+      </div>
+
+      <div class="module-scroll">
+
+        <!-- 01 -->
+        <section class="view chapter on" id="v2" aria-label="Τι είναι το Ψηφιακό Δελτίο Αποστολής">
+          <div class="chapter-head">
+            <div class="ch-num">01</div>
+            <div>
+              <div class="ch-kicker">SECTIONS / ΡΟΛΟΙ</div>
+              <h2>Οι ρόλοι και τα έντυπα με λίγα λόγια</h2>
+              <p>Τι είναι κάθε έντυπο, ποιος το συντάσσει, ποιος το δέχεται και ποιες μορφές μπορείτε να δείτε.</p>
+            </div>
+          </div>
+          <div id="basics" class="glossary"></div>
+        </section>
+
+        <!-- 02 -->
+        <section class="view chapter" id="vl" aria-label="Κύκλος ζωής παραστατικού">
+          <div class="chapter-head">
+            <div class="ch-num">02</div>
+            <div>
+              <div class="ch-kicker">LIFECYCLE / ΚΥΚΛΟΣ ΖΩΗΣ</div>
+              <h2>Κύκλος ζωής παραστατικού</h2>
+              <p>Από την έκδοση στην ολοκλήρωση: οι καταστάσεις του παραστατικού, ποιος κάνει κάθε βήμα και τι ισχύει σε μεταφόρτωση, ακύρωση ή απόρριψη.</p>
+            </div>
+          </div>
+          <div id="life"></div>
+        </section>
+
+        <!-- 03 -->
+        <section class="view chapter" id="v1" aria-label="Παραδείγματα έκδοσης Δ.Α.">
+          <div class="chapter-head">
+            <div class="ch-num">03</div>
+            <div>
+              <div class="ch-kicker">EXAMPLES / ΠΑΡΑΔΕΙΓΜΑΤΑ</div>
+              <h2>Παραδείγματα έκδοσης Δ.Α.</h2>
+              <p>Επιλέξτε ένα παράδειγμα και συμπληρώστε τα πεδία. Το πόρισμα εμφανίζεται αυτόματα παρακάτω.</p>
+            </div>
+          </div>
+
+          <div class="case">
+            <div class="params">
+              <div class="zone-tag"><span>ΠΕΡΙΠΤΩΣΕΙΣ ΕΚΔΟΣΗΣ Δ.Α.</span><i></i></div>
+              <div id="wiz" class="wiz-grid"></div>
+            </div>
+            <div class="report">
+              <div class="zone-tag"><span>ΠΟΡΙΣΜΑ</span><i></i></div>
+              <div id="res" class="report-grid"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 04 -->
+        <section class="view chapter" id="vt" aria-label="Διάγραμμα διακινήσεων">
+          <div class="chapter-head">
+            <div class="ch-num">04</div>
+            <div>
+              <div class="ch-kicker">CHART / ΔΙΑΓΡΑΜΜΑ</div>
+              <h2>Διάγραμμα διακινήσεων (Απλή - Τριγωνική διακίνηση)</h2>
+              <p>Ορίστε οντότητες και ρόλους. Ο χάρτης και τα συνδεδεμένα ΑΦΜ προκύπτουν αυτόματα.</p>
+            </div>
+          </div>
+
+          <div class="case">
+            <div class="params">
+              <div class="zone-tag"><span>ΣΤΟΙΧΕΙΑ</span><i></i></div>
+              <div class="sec">
+                <h2>Έτοιμο παράδειγμα</h2>
+                <select id="t-ex" aria-label="Επιλογή παραδείγματος"></select>
+              </div>
+              <div class="sec">
+                <h2>Οντότητες</h2>
+                <div class="ents" id="t-ents"></div>
+                <p class="hint">Τα ονόματα μπορούν να αλλαχθούν ελεύθερα.</p>
+              </div>
+              <div class="sec">
+                <h2>Δεδομένα διαδρομής</h2>
+                <div id="t-qs"></div>
+              </div>
+              <div class="actions">
+                <button class="btn" id="t-reset" type="button">Μηδενισμός</button>
+                <button class="btn primary" id="t-print" type="button">Εκτύπωση</button>
+              </div>
+            </div>
+            <div class="report">
+              <div class="zone-tag"><span>ΔΙΑΓΡΑΜΜΑ &amp; ΡΟΛΟΙ</span><i></i></div>
+              <div id="t-res" class="report-grid"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 05 -->
+        <section class="view chapter" id="v3" aria-label="Ερωτήσεις-Απαντήσεις">
+          <div class="chapter-head">
+            <div class="ch-num">05</div>
+            <div>
+              <div class="ch-kicker">NOTES / ΕΡΩΤΗΣΕΙΣ-ΑΠΑΝΤΗΣΕΙΣ</div>
+              <h2>Συχνές απορίες, ξεχωριστά ανά θέμα</h2>
+              <p>Οι συνηθέστερες απορίες, χωρισμένες σε ενότητες.</p>
+            </div>
+          </div>
+          <div id="faq" class="faq-grid"></div>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <footer class="statusbar">
+    <span class="st-field">ΕΚΔΟΣΗ <b>2026</b></span>
+    <span>Βοήθημα ανάλυσης · δεν αποτελεί φορολογική συμβουλή</span>
+    <span class="mono" aria-hidden="true"></span>
+  </footer>
+
+</div>
+<script src="./app.js"></script>
+</body>
+</html>
